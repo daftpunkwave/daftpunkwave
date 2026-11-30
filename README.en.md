@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img src="assets/banner-dark.svg" alt="Lucien · game agent" width="100%">
+  <img src="assets/banner-dark.svg" alt="Lucien · game × agent" width="100%">
 </picture>
 
 <sub><a href="README.md">简体中文</a> &nbsp;·&nbsp; <b>English</b></sub>
@@ -20,7 +20,7 @@ I was making my own games before agents took off, then found that building agent
 
 ```yaml
 player:   Lucien
-class:    game agent
+class:    game × agent
 fav_lang: C#                # though I write TypeScript and Python the most
 rule:     an agent sees only what a player sees
 bgm:      House / Trance — Daft Punk, Deadmau5, Eric Prydz, Kygo
@@ -68,32 +68,32 @@ Levels not unlocked yet, plus a tool built along the way.
 ## Loadout
 
 **Languages** &nbsp;
-![TypeScript](https://img.shields.io/badge/TypeScript-1A1A22?style=flat-square&logo=typescript&logoColor=F4C25B)
-![C#](https://img.shields.io/badge/C%23-1A1A22?style=flat-square&logo=dotnet&logoColor=F4C25B)
-![Python](https://img.shields.io/badge/Python-1A1A22?style=flat-square&logo=python&logoColor=F4C25B)
-![Rust](https://img.shields.io/badge/Rust-1A1A22?style=flat-square&logo=rust&logoColor=F4C25B)
-![Go](https://img.shields.io/badge/Go-1A1A22?style=flat-square&logo=go&logoColor=F4C25B)
+![TypeScript](https://img.shields.io/badge/TypeScript-1B1530?style=flat-square&logo=typescript&logoColor=FF3E9A)
+![C#](https://img.shields.io/badge/C%23-1B1530?style=flat-square&logo=dotnet&logoColor=FF3E9A)
+![Python](https://img.shields.io/badge/Python-1B1530?style=flat-square&logo=python&logoColor=FF3E9A)
+![Rust](https://img.shields.io/badge/Rust-1B1530?style=flat-square&logo=rust&logoColor=FF3E9A)
+![Go](https://img.shields.io/badge/Go-1B1530?style=flat-square&logo=go&logoColor=FF3E9A)
 
 **Game** &nbsp;
-![Godot](https://img.shields.io/badge/Godot-1A1A22?style=flat-square&logo=godotengine&logoColor=F4C25B)
-![.NET](https://img.shields.io/badge/.NET-1A1A22?style=flat-square&logo=dotnet&logoColor=F4C25B)
-![Behavior Tree](https://img.shields.io/badge/Behavior_Tree-1A1A22?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRjRDMjVCIiBzdHJva2Utd2lkdGg9IjIiPjxwYXRoIGQ9Ik0xMiA3djRNMTIgMTFINnY2TTEyIDExaDZ2NiIvPjxyZWN0IHg9IjkiIHk9IjIiIHdpZHRoPSI2IiBoZWlnaHQ9IjUiIHJ4PSIxIiBmaWxsPSIjRjRDMjVCIi8%2BPHJlY3QgeD0iMyIgeT0iMTciIHdpZHRoPSI2IiBoZWlnaHQ9IjUiIHJ4PSIxIiBmaWxsPSIjRjRDMjVCIi8%2BPHJlY3QgeD0iMTUiIHk9IjE3IiB3aWR0aD0iNiIgaGVpZ2h0PSI1IiByeD0iMSIgZmlsbD0iI0Y0QzI1QiIvPjwvc3ZnPg%3D%3D)
-![Three.js](https://img.shields.io/badge/Three.js-1A1A22?style=flat-square&logo=threedotjs&logoColor=F4C25B)
+![Godot](https://img.shields.io/badge/Godot-1B1530?style=flat-square&logo=godotengine&logoColor=FFC94A)
+![.NET](https://img.shields.io/badge/.NET-1B1530?style=flat-square&logo=dotnet&logoColor=FFC94A)
+![Behavior Tree](https://img.shields.io/badge/Behavior_Tree-1B1530?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRkZDOTRBIiBzdHJva2Utd2lkdGg9IjIiPjxwYXRoIGQ9Ik0xMiA3djRNMTIgMTFINnY2TTEyIDExaDZ2NiIvPjxyZWN0IHg9IjkiIHk9IjIiIHdpZHRoPSI2IiBoZWlnaHQ9IjUiIHJ4PSIxIiBmaWxsPSIjRkZDOTRBIi8%2BPHJlY3QgeD0iMyIgeT0iMTciIHdpZHRoPSI2IiBoZWlnaHQ9IjUiIHJ4PSIxIiBmaWxsPSIjRkZDOTRBIi8%2BPHJlY3QgeD0iMTUiIHk9IjE3IiB3aWR0aD0iNiIgaGVpZ2h0PSI1IiByeD0iMSIgZmlsbD0iI0ZGQzk0QSIvPjwvc3ZnPg%3D%3D)
+![Three.js](https://img.shields.io/badge/Three.js-1B1530?style=flat-square&logo=threedotjs&logoColor=FFC94A)
 
 **Agents** &nbsp;
-![MCP](https://img.shields.io/badge/MCP-1A1A22?style=flat-square&logo=modelcontextprotocol&logoColor=F4C25B)
-![Claude Agent SDK](https://img.shields.io/badge/Claude_Agent_SDK-1A1A22?style=flat-square&logo=claude&logoColor=F4C25B)
-![OpenAI SDK](https://img.shields.io/badge/OpenAI_SDK-1A1A22?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRjRDMjVCIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTggM0g3YTIgMiAwIDAgMC0yIDJ2NGEyIDIgMCAwIDEtMiAyIDIgMiAwIDAgMSAyIDJ2NGEyIDIgMCAwIDAgMiAyaDFNMTYgM2gxYTIgMiAwIDAgMSAyIDJ2NGEyIDIgMCAwIDAgMiAyIDIgMiAwIDAgMC0yIDJ2NGEyIDIgMCAwIDEtMiAyaC0xIi8%2BPC9zdmc%2B)
-![LangGraph](https://img.shields.io/badge/LangGraph-1A1A22?style=flat-square&logo=langgraph&logoColor=F4C25B)
+![MCP](https://img.shields.io/badge/MCP-1B1530?style=flat-square&logo=modelcontextprotocol&logoColor=3EE6B5)
+![Claude Agent SDK](https://img.shields.io/badge/Claude_Agent_SDK-1B1530?style=flat-square&logo=claude&logoColor=3EE6B5)
+![OpenAI SDK](https://img.shields.io/badge/OpenAI_SDK-1B1530?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjM0VFNkI1IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTggM0g3YTIgMiAwIDAgMC0yIDJ2NGEyIDIgMCAwIDEtMiAyIDIgMiAwIDAgMSAyIDJ2NGEyIDIgMCAwIDAgMiAyaDFNMTYgM2gxYTIgMiAwIDAgMSAyIDJ2NGEyIDIgMCAwIDAgMiAyIDIgMiAwIDAgMC0yIDJ2NGEyIDIgMCAwIDEtMiAyaC0xIi8%2BPC9zdmc%2B)
+![LangGraph](https://img.shields.io/badge/LangGraph-1B1530?style=flat-square&logo=langgraph&logoColor=3EE6B5)
 
 **Engineering** &nbsp;
-![Node.js](https://img.shields.io/badge/Node.js-1A1A22?style=flat-square&logo=nodedotjs&logoColor=F4C25B)
-![Fastify](https://img.shields.io/badge/Fastify-1A1A22?style=flat-square&logo=fastify&logoColor=F4C25B)
-![Vite](https://img.shields.io/badge/Vite-1A1A22?style=flat-square&logo=vite&logoColor=F4C25B)
-![React](https://img.shields.io/badge/React-1A1A22?style=flat-square&logo=react&logoColor=F4C25B)
-![pnpm](https://img.shields.io/badge/pnpm-1A1A22?style=flat-square&logo=pnpm&logoColor=F4C25B)
-![Vitest](https://img.shields.io/badge/Vitest-1A1A22?style=flat-square&logo=vitest&logoColor=F4C25B)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1A1A22?style=flat-square&logo=githubactions&logoColor=F4C25B)
+![Node.js](https://img.shields.io/badge/Node.js-1B1530?style=flat-square&logo=nodedotjs&logoColor=38B6FF)
+![Fastify](https://img.shields.io/badge/Fastify-1B1530?style=flat-square&logo=fastify&logoColor=38B6FF)
+![Vite](https://img.shields.io/badge/Vite-1B1530?style=flat-square&logo=vite&logoColor=38B6FF)
+![React](https://img.shields.io/badge/React-1B1530?style=flat-square&logo=react&logoColor=38B6FF)
+![pnpm](https://img.shields.io/badge/pnpm-1B1530?style=flat-square&logo=pnpm&logoColor=38B6FF)
+![Vitest](https://img.shields.io/badge/Vitest-1B1530?style=flat-square&logo=vitest&logoColor=38B6FF)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1B1530?style=flat-square&logo=githubactions&logoColor=38B6FF)
 
 ## Side B
 
@@ -120,10 +120,10 @@ The agent-infrastructure line lives on my other account, [@daftpunkwav](https://
   <img src="assets/footer-dark.svg" alt="Now playing: Harder, Better, Faster, Stronger — Daft Punk" width="100%">
 </picture>
 
-<a href="mailto:daftpunk.wav@outlook.com"><img alt="Outlook" src="https://img.shields.io/badge/daftpunk.wav%40outlook.com-1A1A22?style=flat-square&logo=minutemailer&logoColor=F4C25B"></a>
-<a href="mailto:daftpunkwav@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/daftpunkwav%40gmail.com-1A1A22?style=flat-square&logo=gmail&logoColor=F4C25B"></a>
-<a href="https://x.com/daftpunkwave"><img alt="X" src="https://img.shields.io/badge/%40daftpunkwave-1A1A22?style=flat-square&logo=x&logoColor=F4C25B"></a>
-<a href="https://discord.com/users/daftpunkwav"><img alt="Discord" src="https://img.shields.io/badge/daftpunkwav-1A1A22?style=flat-square&logo=discord&logoColor=F4C25B"></a>
+<a href="mailto:daftpunk.wav@outlook.com"><img alt="Outlook" src="https://img.shields.io/badge/daftpunk.wav%40outlook.com-1B1530?style=flat-square&logo=minutemailer&logoColor=38B6FF"></a>
+<a href="mailto:daftpunkwav@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/daftpunkwav%40gmail.com-1B1530?style=flat-square&logo=gmail&logoColor=FF3E9A"></a>
+<a href="https://x.com/daftpunkwave"><img alt="X" src="https://img.shields.io/badge/%40daftpunkwave-1B1530?style=flat-square&logo=x&logoColor=FFC94A"></a>
+<a href="https://discord.com/users/daftpunkwav"><img alt="Discord" src="https://img.shields.io/badge/daftpunkwav-1B1530?style=flat-square&logo=discord&logoColor=9D6BFF"></a>
 
 <sub>Thanks for playing.</sub>
 
