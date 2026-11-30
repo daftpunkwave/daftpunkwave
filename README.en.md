@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img src="assets/banner-dark.svg" alt="Lucien · game × agent engineer" width="100%">
+  <img src="assets/banner-dark.svg" alt="Lucien · game agent" width="100%">
 </picture>
 
 <sub><a href="README.md">简体中文</a> &nbsp;·&nbsp; <b>English</b></sub>
@@ -20,7 +20,7 @@ I was making my own games before agents took off, then found that building agent
 
 ```yaml
 player:   Lucien
-class:    game × agent engineer
+class:    game agent
 fav_lang: C#                # though I write TypeScript and Python the most
 rule:     an agent sees only what a player sees
 bgm:      House / Trance — Daft Punk, Deadmau5, Eric Prydz, Kygo

@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img src="assets/banner-dark.svg" alt="Lucien · game × agent engineer" width="100%">
+  <img src="assets/banner-dark.svg" alt="Lucien · game agent" width="100%">
 </picture>
 
 <sub><b>简体中文</b> &nbsp;·&nbsp; <a href="README.en.md">English</a></sub>
@@ -20,7 +20,7 @@ Agent 火起来之前我在自己做游戏，后来发现给游戏做 Agent 更�
 
 ```yaml
 player:   Lucien
-class:    game × agent engineer
+class:    game agent
 fav_lang: C#                # 写得最多的其实是 TypeScript 和 Python
 rule:     an agent sees only what a player sees
 bgm:      House / Trance — Daft Punk, Deadmau5, Eric Prydz, Kygo
